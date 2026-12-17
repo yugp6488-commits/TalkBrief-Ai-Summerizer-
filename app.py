@@ -82,8 +82,6 @@ def summarize(dialogue: str) -> str:
 
     return tokenizer.decode(outputs[0], skip_special_tokens=True)
 
-
-
 demo = gr.Interface(
     fn=summarize,
     inputs=gr.Textbox(lines=8, placeholder="Paste dialogue here...", label="Input Dialogue"),
