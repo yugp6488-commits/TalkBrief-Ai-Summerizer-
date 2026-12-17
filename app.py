@@ -80,7 +80,7 @@ def summarize(dialogue: str) -> str:
             early_stopping=True,
         )
 
-    return tokenizer.decode(outputs[0], skip_special_tokens=True)
+    return tokenizer.decode(outputs[0], skip_special_tokens=True)  
 
 demo = gr.Interface(
     fn=summarize,
